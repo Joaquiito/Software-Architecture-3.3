@@ -1,4 +1,4 @@
-# Exercise 3 - Basic Netflix-like Movie Consultation System
+# Basic Netflix-like Movie Consultation System
 
 ## 📌 Objective
 In this exercise, you will build a **basic Netflix-like system** that allows movie consultation and implements a set of microservices using **MVC architecture** combined with **REST**.
